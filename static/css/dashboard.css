@@ -1,0 +1,309 @@
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background: white;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo {
+    width: 40px;
+}
+
+.brand {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* =========================
+   DASHBOARD LAYOUT
+========================= */
+.dashboard {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+.dashboard-title {
+    margin-bottom: 20px;
+}
+
+/* =========================
+   SUMMARY CARDS
+========================= */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.card-title {
+    font-size: 14px;
+    color: #555;
+}
+
+.card-value {
+    margin-top: 8px;
+}
+
+/* =========================
+   PANELS
+========================= */
+.panel {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   ENTRY LIST
+========================= */
+.entry-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.entry-main {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.entry-name {
+    font-weight: bold;
+}
+
+.entry-date {
+    font-size: 12px;
+    color: #888;
+}
+
+.entry-details {
+    display: flex;
+    gap: 16px;
+    font-size: 14px;
+    color: #444;
+}
+
+
+/* =========================
+   ALERT PANEL
+========================= */
+.panel.warning {
+    background: #fff4e5;
+    border-left: 5px solid #ff9800;
+}
+
+/* =========================
+   BUTTON VARIANTS
+========================= */
+.btn.small {
+    width: auto;
+    padding: 6px 12px;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 1px solid #333;
+    color: #333;
+}
+
+
+/* =========================
+   PAYMENT STATUS BADGES
+========================= */
+.badge {
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+.badge.paid {
+    background-color: #e6f4ea;
+    color: #1e7e34;
+}
+
+.badge.pending {
+    background-color: #fff4e5;
+    color: #b26a00;
+}
+
+/* Align badge + date */
+.entry-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.entry-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    padding: 10px 0;
+}
+
+.entry-link:hover {
+    background-color: #f6f6f6;
+    border-radius: 6px;
+}
+
+.entry-item {
+    border-bottom: 1px solid #eee;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    color: #555;
+}
+
+.detail-value {
+    font-weight: bold;
+}
+
+/* =========================
+   EDIT ENTRY FORM
+========================= */
+.edit-form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+}
+
+.form-row label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+.form-row input,
+.form-row select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    font-size: 14px;
+}
+
+.form-row input[readonly] {
+    background-color: #f2f2f2;
+    cursor: not-allowed;
+}
+
+
+/* customers.html styles */
+
+
+/* =========================
+   PAGE HEADER
+========================= */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   CUSTOMER TABLE
+========================= */
+.customer-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.customer-table th,
+.customer-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.customer-table th {
+    background-color: #f6f6f6;
+    font-weight: bold;
+}
+
+.customer-table tr:hover {
+    background-color: #fafafa;
+}
+
+/* =========================
+   TABLE LINKS
+========================= */
+.link {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+
+
+/* =========================
+   STATISTICS ROWS
+========================= */
+.stats-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.stats-row:last-child {
+    border-bottom: none;
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MVMS Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Shared styles -->
+    <link rel="stylesheet" href="../static/css/styles.css">
+    <!-- Dashboard specific styles -->
+    <link rel="stylesheet" href="../static/css/dashboard.css">
+</head>
+<body>
+
+<!-- =========================
+     TOP NAVBAR
+========================= -->
+<header class="navbar">
+    <div class="nav-left">
+        <img src="../static/assests/logo.png" alt="MVMS Logo" class="nav-logo">
+        <span class="brand">MVMS</span>
+        <a href="/logout" class="btn secondary">Logout</a>
+
+    </div>
+
+    <div class="nav-right">
+        <span class="user-name">Hello, Vendor</span>
+        <button class="btn secondary small">Logout</button>
+    </div>
+</header>
+
+<!-- =========================
+     MAIN DASHBOARD CONTENT
+========================= -->
+<main class="dashboard">
+
+    <h1 class="dashboard-title">Dashboard</h1>
+
+    <!-- =========================
+         SUMMARY CARDS
+    ========================= -->
+    <section class="summary-cards">
+
+        <div class="card">
+            <p class="card-title">Total Customers</p>
+            <h2 class="card-value">42</h2>
+        </div>
+
+        <div class="card">
+            <p class="card-title">Milk Sold Today (L)</p>
+            <h2 class="card-value">128</h2>
+        </div>
+
+        <div class="card">
+            <p class="card-title">Pending Amount (₹)</p>
+            <h2 class="card-value">3,200</h2>
+        </div>
+
+        <div class="card">
+            <p class="card-title">Inactive Customers</p>
+            <h2 class="card-value">5</h2>
+        </div>
+
+    </section>
+
+    <!-- =========================
+         RECENT DAILY ENTRIES
+    ========================= -->
+    <section class="panel">
+        <div class="panel-header">
+            <h3>Recent Milk Entries</h3>
+            <button class="btn outline small">View All</button>
+        </div>
+
+        <ul class="entry-list">
+
+            <li class="entry-item">
+                <a href="entry_detail.html" class="entry-link">
+                
+                    <div class="entry-main">
+                        <span class="entry-name">Ramesh</span>
+                    
+                        <div class="entry-right">
+                            <span class="badge paid">PAID</span>
+                            <span class="entry-date">Today</span>
+                        </div>
+                    </div>
+                
+                    <div class="entry-details">
+                        <span>Milk: <strong>12 L</strong></span>
+                        <span>Rate: <strong>₹60/L</strong></span>
+                        <span>Amount: <strong>₹720</strong></span>
+                    </div>
+                
+                </a>
+            </li>
+        
+        </ul>
+
+
+
+    </section>
+
+    <!-- =========================
+         ALERTS / REMINDERS
+    ========================= -->
+    <section class="panel warning">
+        <h3>Pending Payments</h3>
+        <p>3 customers have pending payments.</p>
+    </section>
+
+</main>
+
+</body>
+</html>

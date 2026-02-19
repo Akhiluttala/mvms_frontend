@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Shared styles -->
+    <link rel="stylesheet" href="../static/css/styles.css">
+    <link rel="stylesheet" href="../static/css/dashboard.css">
+</head>
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<header class="navbar">
+    <div class="nav-left">
+        <img src="../static/assests/logo.png" class="nav-logo" alt="MVMS Logo">
+        <span class="brand">MVMS</span>
+    </div>
+</header>
+
+<!-- =========================
+     MAIN CONTENT
+========================= -->
+<main class="dashboard">
+
+    <!-- Page header -->
+    <div class="page-header">
+        <h1>Customers</h1>
+        <a href="add_customer.html" class="btn primary small">+ Add Customer</a>
+    </div>
+
+    <!-- =========================
+         CUSTOMER TABLE
+    ========================= -->
+    <section class="panel">
+
+        <table class="customer-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Phone</th>
+                    <th>Rate (₹/L)</th>
+                    <th>Payment Type</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Ramesh</td>
+                    <td>9876543210</td>
+                    <td>60</td>
+                    <td>Monthly</td>
+                    <td><span class="badge paid">Active</span></td>
+                    <td>
+                        <a href="edit_customer.html" class="link">Edit</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Suresh</td>
+                    <td>9123456789</td>
+                    <td>58</td>
+                    <td>Daily</td>
+                    <td><span class="badge pending">Inactive</span></td>
+                    <td>
+                        <a href="edit_customer.html" class="link">Edit</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+
+</main>
+
+</body>
+</html>

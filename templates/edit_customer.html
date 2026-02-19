@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Customer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Shared styles -->
+    <link rel="stylesheet" href="../static/css/styles.css">
+    <link rel="stylesheet" href="../static/css/dashboard.css">
+</head>
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<header class="navbar">
+    <div class="nav-left">
+        <img src="../static/assests/logo.png" class="nav-logo" alt="MVMS Logo">
+        <span class="brand">MVMS</span>
+    </div>
+</header>
+
+<!-- =========================
+     MAIN CONTENT
+========================= -->
+<main class="dashboard">
+
+    <h1>Edit Customer</h1>
+
+    <!-- =========================
+         EDIT CUSTOMER FORM
+    ========================= -->
+    <form class="panel edit-form">
+
+        <!-- Customer Name -->
+        <div class="form-row">
+            <label>Customer Name</label>
+            <input type="text" value="Ramesh" required>
+        </div>
+
+        <!-- Phone Number (read-only) -->
+        <div class="form-row">
+            <label>Phone Number</label>
+            <input type="tel" value="9876543210" readonly>
+        </div>
+
+        <!-- Address -->
+        <div class="form-row">
+            <label>Address</label>
+            <input type="text" value="Near Main Road">
+        </div>
+
+        <!-- Default Milk Rate -->
+        <div class="form-row">
+            <label>Default Milk Rate (₹ / Litre)</label>
+            <input type="number" min="1" value="60">
+        </div>
+
+        <!-- Payment Type -->
+        <div class="form-row">
+            <label>Payment Type</label>
+            <select>
+                <option value="daily">Daily</option>
+                <option value="weekly">Weekly</option>
+                <option value="monthly" selected>Monthly</option>
+            </select>
+        </div>
+
+        <!-- Customer Status -->
+        <div class="form-row">
+            <label>Status</label>
+            <select>
+                <option value="active" selected>Active</option>
+                <option value="inactive">Inactive</option>
+            </select>
+        </div>
+
+        <!-- Action buttons -->
+        <div class="action-row">
+            <button class="btn primary">Save Changes</button>
+            <a href="customers.html" class="btn secondary">Cancel</a>
+        </div>
+
+    </form>
+
+</main>
+
+</body>
+</html>

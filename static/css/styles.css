@@ -1,0 +1,258 @@
+/* =========================
+   GLOBAL RESET & BASE
+   ========================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e0e0e0;
+    min-height: 100vh;
+}
+
+/* =========================
+   SHARED ELEMENTS
+   ========================= */
+.logo {
+    width: 250px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 24px;
+}
+
+/* =========================
+   BUTTONS (GLOBAL)
+   ========================= */
+.btn {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Make anchor tags behave like buttons */
+a.btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+
+.primary {
+    background: #111;
+    color: white;
+}
+
+.primary:hover{
+    background-color: #39ff14;
+    color: black;
+}
+
+.secondary {
+    background: #111;
+    color: white;
+}
+
+.secondary:hover{
+    background-color: #39ff14;
+    color: black;
+}
+
+.disabled {
+    background: #888;
+    cursor: not-allowed;
+}
+
+.enabled {
+    background: #39ff14;
+    color: black;
+}
+
+
+/* =========================
+   FLASH MESSAGES
+========================= */
+.flash {
+    width: 260px;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.flash.error {
+    background-color: #fdecea;
+    color: #d93025;
+}
+
+.flash.success {
+    background-color: #e6f4ea;
+    color: #1e7e34;
+}
+
+
+/* =========================
+   CENTERED PAGES
+   (Landing / Login / Signup)
+   ========================= */
+.center-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-card {
+    text-align: center;
+}
+
+/* Inputs for login / signup ONLY */
+.form-card input {
+    width: 260px;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+/* Password toggle box */
+.password-box {
+    position: relative;
+    width: 260px;
+    margin: 0 auto;
+}
+
+.toggle {
+    position: absolute;
+    right: 10px;
+    top: 20px;
+    cursor: pointer;
+}
+
+/* Buttons in centered pages */
+.form-card .btn {
+    width: 260px;
+    margin-top: 16px;
+}
+
+/* =========================
+   DAILY ENTRY PAGE
+   ========================= */
+/* .daily-page {
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.daily-container {
+    text-align: center;
+}
+
+/* Form container */
+.grid-form {
+    width: 420px;
+    margin-top: 20px;
+} */
+
+/* Each row = GRID, not flex */
+.row {
+    display: grid;
+    grid-template-columns: max-content 240px; /* label | input */
+    align-items: center;
+    column-gap: 16px;
+    margin-bottom: 14px;
+}
+
+/* LEFT LABEL (same width for all rows) */
+.label {
+    background: black;
+    color: white;
+    padding: 10px 14px;
+    text-align: left;
+    white-space: nowrap; /* longest label decides width */
+    width: 201px;
+}
+
+/* RIGHT INPUT */
+.field input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+/* Validation states */
+.input-error {
+    border-color: #d93025 !important;
+}
+
+.input-success {
+    border-color: #34a853 !important;
+}
+
+/* =========================
+   ACTION BUTTONS (DAILY PAGE)
+   ========================= */
+.action-row {
+    display: flex;
+    justify-content: center;
+    gap: 24px;          /* THIS fixes buttons being too close */
+    margin-top: 28px;
+}
+
+/* Smaller buttons for daily page */
+.action-row .btn {
+    width: 200px;
+}
+
+
+@media (max-width: 480px) {
+
+    /* Centered pages (login/signup/landing) */
+    .form-card input,
+    .form-card .btn {
+        width: 100%;
+    }
+
+    .password-box {
+        width: 100%;
+    }
+
+    /* Daily entry page */
+    .grid-form {
+        width: 100%;
+        padding: 0 16px;
+    }
+
+    /* Stack label and input */
+    .row {
+        grid-template-columns: 1fr;
+        row-gap: 6px;
+    }
+
+    .label {
+        width: 100%;
+        white-space: normal; /* allow wrapping on small screens */
+    }
+
+    /* Inputs full width */
+    .field input {
+        width: 100%;
+    }
+
+    /* Stack buttons vertically */
+    .action-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .action-row .btn {
+        width: 100%;
+    }
+}
